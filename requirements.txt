@@ -1,0 +1,6 @@
+# 可选依赖 - 更好的HTTP支持
+httpx>=0.24.0
+
+# 开发依赖
+pytest>=7.0
+pytest-cov>=4.0
